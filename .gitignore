@@ -1,0 +1,17 @@
+# Jupyter e Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Dados brutos da Riot: têm Riot ID e puuid dos outros 9 jogadores de cada partida.
+# Não publicar. Ficam só na sua máquina.
+data/raw/
+
+# Arquivos pessoais de estudo (instruções do Claude e roteiro): ficam só na sua máquina.
+CLAUDE.md
+.claude/
+Projeto de estudo ML do zero com meus dados de LoL.md
+
+# Sistema
+Thumbs.db
+desktop.ini
