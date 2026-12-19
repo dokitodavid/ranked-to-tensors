@@ -1,13 +1,13 @@
 # Ranked to Tensors
 
-Aprendendo Machine Learning do zero até o PyTorch com o meu próprio histórico de ranqueadas de League of Legends: a matemática à mão, os algoritmos em NumPy puro e depois a comparação com scikit-learn e PyTorch.
+Aprendendo Machine Learning do zero até o PyTorch com o meu próprio histórico de ranqueadas de League of Legends: cada conta passo a passo em Python puro, os algoritmos em NumPy puro e depois a comparação com scikit-learn e PyTorch.
 
 ## A ideia
 
 Cada algoritmo segue a mesma ordem:
 
 1. **Intuição**: o que o modelo tenta fazer.
-2. **Matemática à mão**: a derivação passo a passo, escrita em Markdown com LaTeX no próprio notebook. Logo abaixo fica a ∴ Formalização: a fórmula e a sua aplicação aos dados num gráfico com matplotlib.
+2. **Conta passo a passo**: a matemática em Python puro, sem NumPy e sem funções prontas, mostrando cada valor intermediário. Logo abaixo fica a ∴ Formalização: a fórmula e a sua aplicação aos dados num gráfico com matplotlib.
 3. **NumPy puro**: implementação do zero.
 4. **Biblioteca**: comparação com scikit-learn (e, no fim, PyTorch).
 
